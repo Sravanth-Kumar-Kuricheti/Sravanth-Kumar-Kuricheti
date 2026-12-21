@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Sravanth%20Kumar%20Kuricheti&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%7C%20Full-Stack%20Development%20%7C%20Data%20Analytics%20%26%20DevOps&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=210&amp;section=header&amp;text=Sravanth%20Kumar%20Kuricheti&amp;fontSize=40&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Entry-Level%20Software%20Engineer%20%7C%20AI%20ML%20%7C%20Full-Stack%20Developer&amp;descSize=17&amp;descAlignY=62&amp;animation=fadeIn" width="100%" alt="Header Banner" />
 
 <!-- Typing SVG Subtitle -->
 <a href="https://github.com/Sravanth-Kumar-Kuricheti">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Production+AI+%26+Full-Stack+Web+Applications;B.Tech+in+AI+%26+Data+Science+%7C+Hyderabad%2C+India;7x+AICTE+Virtual+Intern+%7C+AI%2FML+%7C+GenAI+%7C+Data+%7C+Cloud;FastAPI+%E2%80%A2+React+%E2%80%A2+Streamlit+%E2%80%A2+Groq+%E2%80%A2+Docker+%E2%80%A2+AWS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Open+to+Entry-Level+Software+Engineer+%26+IT+Roles;Building+Production+AI+%26+Full-Stack+Web+Applications;B.Tech+in+AI+%26+Data+Science+%7C+Hyderabad%2C+India;7x+AICTE+Virtual+Intern+%7C+FastAPI+%E2%80%A2+React+%E2%80%A2+Docker+%E2%80%A2+AWS" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -36,6 +36,26 @@
 </p>
 
 </div>
+
+---
+
+## 🎯 Interested IT & Software Roles
+
+<div align="center">
+  <p>
+    <img src="https://img.shields.io/badge/PRIMARY_TARGET-Entry--Level_Software_Engineer-0EA5E9?style=for-the-badge" alt="Primary Target: Entry-Level Software Engineer" />
+    <img src="https://img.shields.io/badge/STATUS-Open_to_Work-10B981?style=for-the-badge" alt="Status: Open to Work" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Full--Stack_Developer-1E293B?style=for-the-badge" alt="Full-Stack Developer" />
+    <img src="https://img.shields.io/badge/Python_%2F_Backend_Developer-1E293B?style=for-the-badge" alt="Python / Backend Developer" />
+    <img src="https://img.shields.io/badge/AI_%2F_ML_Engineer-1E293B?style=for-the-badge" alt="AI / ML Engineer" />
+    <img src="https://img.shields.io/badge/Data_Analyst_%2F_Engineer-1E293B?style=for-the-badge" alt="Data Analyst / Engineer" />
+    <img src="https://img.shields.io/badge/Cloud_%2F_DevOps_Associate-1E293B?style=for-the-badge" alt="Cloud / DevOps Associate" />
+  </p>
+</div>
+
+> Bringing hands-on experience across **full-stack web development, Python backend APIs, AI/GenAI, data analytics, and DevOps** — primarily seeking **Entry-Level Software Engineer** (SDE / Associate Software Engineer) opportunities in **Hyderabad, Remote, or across India**.
 
 ---
 
@@ -229,7 +249,7 @@ Hi! I'm **Sravanth Kumar Kuricheti**, a **B.Tech – Artificial Intelligence & D
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sravanth-Kumar-Kuricheti&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="95%" alt="Contribution Activity Graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sravanth-Kumar-Kuricheti&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=0D1117" width="95%" alt="Contribution Activity Graph" />
 
 </div>
 
@@ -240,6 +260,6 @@ Hi! I'm **Sravanth Kumar Kuricheti**, a **B.Tech – Artificial Intelligence & D
 ### Thanks for visiting! If you find any project useful or interesting, feel free to give it a ⭐
 
 <!-- Footer Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2C5364,50:203A43,100:0F2027&amp;height=120&amp;section=footer" width="100%" alt="Footer Banner" />
 
 </div>
